@@ -3,7 +3,7 @@
 ![erp for manufacturing](https://github.com/ramesh1537/erp/assets/141310133/841faae2-2f28-4383-a662-b74beac4baae)
 
 ### Enhanced Efficiency and Productivity
-Manual tasks and redundant processes can bog down retail operations. ERP systems automate routine tasks, such as order processing and payroll management, freeing up valuable time for employees to focus on strategic activities. This boost in efficiency not only increases productivity but also enhances customer service.
+Manual tasks and redundant processes can bog down retail operations. [ERP for retail](https://adsgrill.com/uk/erp/) automates routine tasks, such as order processing and payroll management, freeing up valuable time for employees to focus on strategic activities. This boost in efficiency not only increases productivity but also enhances customer service.
 
 ### Seamless Omnichannel Experience
 Modern consumers expect a consistent experience whether they shop online or in-store. ERPs enable retailers to maintain a seamless omnichannel presence. Inventory updates reflect across all platforms in real time, preventing situations where a product shows as available online but is actually out of stock in-store. This synchronization fosters customer loyalty and trust.
